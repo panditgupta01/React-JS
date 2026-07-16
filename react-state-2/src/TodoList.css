@@ -1,0 +1,81 @@
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.todo-container {
+    width: 450px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.15);
+}
+
+.title,
+.subtitle {
+    text-align: center;
+    color: #333;
+}
+
+.task-input {
+    width: 70%;
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.add-btn,
+.delete-btn,
+.upper-btn,
+.upper-all-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.add-btn {
+    background: #28a745;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.upper-btn {
+    background: #007bff;
+}
+
+.upper-all-btn {
+    background: #6f42c1;
+    margin-top: 15px;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.task {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.checkbox {
+    margin-right: 8px;
+}
